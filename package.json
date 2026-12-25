@@ -40,14 +40,14 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@inquirer/input": "^5.2.1",
-    "@inquirer/select": "^5.3.1"
+    "@inquirer/input": "^7.0.2",
+    "@inquirer/select": "^7.0.2"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
     "ultracite": "^8.3.1"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   }
 }

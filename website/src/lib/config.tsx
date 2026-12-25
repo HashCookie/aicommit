@@ -33,7 +33,7 @@ export const siteConfig = {
     issues: "https://github.com/HashCookie/aicommit/issues",
   },
   hero: {
-    badge: "v1.0.39 · Node >= 20 · Open Source",
+    badge: "v1.0.39 · Node >= 22 · Open Source",
     title: "aicommit",
     description:
       "Generate clean Conventional Commits messages and semantic branch names straight from your staged git diff. 12 KB package, zero heavy SDKs, works with 9+ AI providers including local Ollama.",
